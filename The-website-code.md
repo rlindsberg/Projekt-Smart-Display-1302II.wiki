@@ -1,0 +1,7 @@
+The code is split into different parts of the website, first of all there's a index page that fetches the current message from the database and has a post function that enables the user to send a new message to the database. When a new message is sent to the database, the database table is emptied and then the new message gets added. 
+
+The index page also has links to registering, logging in and logging out. The registering part is done by filling out a form and then sending your input user credentials to a database table which encrypts the password and stores it together with the username. Logging in is done by sending in these credentials and checking if they match the ones stored on the database. 
+
+As for the design part, there are two files: styles.css and reset.css. The reset file is used to make sure that browser dependent style settings doesn't matter. The styles file is where the page design is determined such as fontstyle and size as well as what background to use. The file background.jpg is the background that is used for the website. 
+
+The display page fetches the messaged stored in the database and just display the message in a big font. And it also autorefreshes to check if the message is current or not. 

@@ -6,6 +6,7 @@ Som arkitekt ska förmågan att förstå möjligheter och tillhörande intressen
 
 Analyskompetensen är den deduktiva förmåga att förstå situationen, sammanhang, begrepp och problem, identifiera lämpliga högnivålösningar (arkitektur) och utvärdera och dra slutsatser genom att applicera logiskt tänkande.
 
-Jag (Raman)
 
-![test123](https://drive.google.com/file/d/1UsPyNfEFviTwIun5USTRcc5JKiNhmDqn/view?usp=sharing)
+![test123](https://i.imgur.com/c6SeG6g.jpg)
+
+Se Arkitekturdokumentationen för mer information och diagram om SMART DISPLAY
